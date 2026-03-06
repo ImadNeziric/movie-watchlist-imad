@@ -1,0 +1,38 @@
+body {
+    background-color: #1b1b1b;
+    color: #616260;
+    padding: 20px;
+  }
+
+form,
+  .filters,
+  .storage {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+  }
+
+  h1 {
+    text-align: center;
+  }
+
+  #grid-container {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    background-color: #343432;
+    padding: 5px;
+    gap: 5px;
+  }
+  
+  #grid-container div {
+    background-color: #a1a4ac;
+    color: #000;
+    padding: 10px;
+    font-size: 30px;
+    text-align: center;
+  }
+
+
+  

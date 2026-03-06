@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Watchlist</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <form id="movieForm">
+        <input type="text" id="title" placeholder="Title" required>
+    
+        <select id="category">
+          <option value="Movie">Movie</option>
+          <option value="TV Show">TV Show</option>
+          <option value="Anime">Anime</option>
+        </select>
+    
+        <input type="text" id="genre" placeholder="Genre">
+    
+        <select id="status">
+          <option value="Planned">Planned</option>
+          <option value="Watching">Watching</option>
+          <option value="Finished">Finished</option>
+        </select>
+
+        <input id="release-date-input" type="date">
+        <input id="publisher-input" type="publisher">
+    
+        <input type="number" id="rating" placeholder="Rating (1-5)" min="1" max="5">
+        <input type="text" id="notes" placeholder="Notes">
+    
+        <button type="submit">Add Item</button>
+      </form>
+      
+      <div id="grid-container"></div>
+
+    
+      <script src="script.js"></script>
+</body>
+
+</html>
